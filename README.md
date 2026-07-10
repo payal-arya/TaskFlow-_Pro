@@ -1,83 +1,16 @@
-# TaskFlow-_Pro
-TaskFlow Pro - MERN Project Management Application
+# React + Vite
 
-# TaskFlow Pro
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-A full-stack Project Management Application built using the MERN Stack.
+Currently, two official plugins are available:
 
-## Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-- User Authentication (JWT)
-- User Registration & Login
-- Create Projects
-- Create Tasks
-- Assign Tasks
-- Dashboard
-- Profile Management
+## React Compiler
 
-## Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Frontend
-- React
-- Vite
-- React Router
-- Axios
-- Tailwind CSS
+## Expanding the ESLint configuration
 
-Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT
-- bcryptjs
-
-## Installation
-
-### Clone Repository
-
-```bash
-git clone https://github.com/payal-arya/TaskFlow-_Pro
-```
-
-### Install Client
-
-```bash
-cd client
-npm install
-```
-
-### Install Server
-
-```bash
-cd ../server
-npm install
-```
-
-### Run Backend
-
-```bash
-cd server
-npm run dev
-```
-
-### Run Frontend
-
-```bash
-cd client
-npm run dev
-```
-
-## Environment Variables
-
-Create a `.env` file inside the server folder.
-
-```
-PORT=5000
-MONGO_URI=your_mongodb_uri
-JWT_SECRET=your_secret_key
-```
-
-## Author
-
-Payal Arya
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
